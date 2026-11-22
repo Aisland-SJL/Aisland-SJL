@@ -5,16 +5,4 @@
 建筑师出身，现在用 AI Agent 做工具，也做内容。<br>
 Building tools for AI agents, and making content about them.
 
-### What I'm building
-
-| Project | What it does |
-| :-- | :-- |
-| 🧩 **DeepSeek Harness Plugins** | |
-| [**dsh-worktable**](https://github.com/Aisland-SJL/dsh-worktable) | Agent-project workbench with a live control room |
-| [**dsh-usage**](https://github.com/Aisland-SJL/dsh-usage) | Balance & usage panel with an activity heatmap |
-| [**dsh-reminder**](https://github.com/Aisland-SJL/dsh-reminder) | Completion & approval notifications across windows |
-| 🤖 **Agent Skills** | |
-| [**Aisland-teach**](https://github.com/Aisland-SJL/Aisland-teach) | Teaches from your level, then checks real learning |
-| [**aisland-agent-router**](https://github.com/Aisland-SJL/aisland-agent-router) | Main-led agent routing with concise task recaps |
-| 🌍 **Side Project** | |
-| [**StarMap**](https://github.com/Aisland-SJL/StarMap) | Personal travel atlas on an interactive Cesium globe |
+[**X**](https://x.com/JialunSun) · [**B站**](https://space.bilibili.com/21281163) · [**小红书**](https://www.xiaohongshu.com/user/profile/5cf0e596000000001201eb92) · [**抖音**](https://www.douyin.com/user/MS4wLjABAAAA0yjQ6FOT5e2RdjBtL02_m87Abg6SkL_KGPsjU977glkVM2qeJKwHtlmdR03YRd9r)
